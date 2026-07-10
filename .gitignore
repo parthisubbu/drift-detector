@@ -1,0 +1,33 @@
+# Data files (testing)
+*.csv
+results.json
+
+# Logs
+*.log
+drift_detector.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Visual generation script (not part of the library)
+generate_visuals.py
